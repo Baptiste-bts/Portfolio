@@ -1,0 +1,78 @@
+name: Mise à jour du fil CERT-FR
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"   # toutes les 6 heures
+  workflow_dispatch:         # permet aussi de le lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Récupérer le flux CERT-FR et écrire feed.json
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, datetime, email.utils
+          import xml.etree.ElementTree as ET
+
+          URL = os.environ.get("FEED_URL", "https://www.cert.ssi.gouv.fr/avis/feed/")
+          req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (portfolio-veille; GitHub Actions)"})
+          data = urllib.request.urlopen(req, timeout=30).read()
+          root = ET.fromstring(data)
+
+          def to_iso(text):
+              if not text:
+                  return ""
+              try:
+                  return email.utils.parsedate_to_datetime(text).astimezone(datetime.timezone.utc).isoformat()
+              except Exception:
+                  try:
+                      return datetime.datetime.fromisoformat(text.replace("Z", "+00:00")).astimezone(datetime.timezone.utc).isoformat()
+                  except Exception:
+                      return ""
+
+          items = []
+          for it in root.iter("item"):                      # RSS 2.0
+              items.append({"title": (it.findtext("title") or "").strip(),
+                            "link": (it.findtext("link") or "").strip(),
+                            "pubDate": to_iso(it.findtext("pubDate"))})
+          if not items:                                      # Atom
+              ns = "{http://www.w3.org/2005/Atom}"
+              for en in root.iter(ns + "entry"):
+                  l = en.find(ns + "link")
+                  items.append({"title": (en.findtext(ns + "title") or "").strip(),
+                                "link": (l.get("href") if l is not None else "").strip(),
+                                "pubDate": to_iso(en.findtext(ns + "published") or en.findtext(ns + "updated"))})
+
+          items = [i for i in items if i["title"] and i["link"]]
+          items.sort(key=lambda i: i["pubDate"], reverse=True)
+          items = items[:10]
+          if not items:
+              sys.exit("Aucun avis trouvé dans le flux : on garde l'ancien fichier.")
+
+          old = {}
+          if os.path.exists("feed.json"):
+              try:
+                  old = json.load(open("feed.json", encoding="utf-8"))
+              except Exception:
+                  old = {}
+          if old.get("items") == items:
+              print("Aucun nouvel avis : feed.json inchangé.")
+          else:
+              out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                     "source": URL, "items": items}
+              json.dump(out, open("feed.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+              print("feed.json mis à jour avec", len(items), "avis.")
+          PY
+
+      - name: Enregistrer s'il y a du nouveau
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.json
+          git diff --cached --quiet || (git commit -m "Mise à jour automatique du fil CERT-FR" && git push)
