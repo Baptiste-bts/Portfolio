@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-04T09:42:37+00:00",
+  "updated": "2026-12-04T20:55:02+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
     {
-      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
-      "pubDate": "2026-12-03T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-      "pubDate": "2026-12-02T00:00:00+00:00"
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+      "pubDate": "2026-12-04T00:00:00+00:00"
     }
   ]
 }
