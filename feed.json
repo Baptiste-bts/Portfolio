@@ -1,10 +1,45 @@
 {
-  "updated": "2026-12-08T02:07:09+00:00",
+  "updated": "2026-12-08T18:35:47+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+      "pubDate": "2026-12-08T00:00:00+00:00"
+    },
     {
       "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
@@ -19,41 +54,6 @@
       "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
       "pubDate": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-      "pubDate": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-      "pubDate": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
     }
   ]
 }
