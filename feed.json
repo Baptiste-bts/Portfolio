@@ -1,10 +1,35 @@
 {
-  "updated": "2026-12-04T20:55:02+00:00",
+  "updated": "2026-12-08T02:07:09+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "pubDate": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "pubDate": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "pubDate": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "pubDate": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "pubDate": "2026-12-07T00:00:00+00:00"
+    },
     {
       "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
@@ -28,31 +53,6 @@
     {
       "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
-      "pubDate": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
       "pubDate": "2026-12-04T00:00:00+00:00"
     }
   ]
