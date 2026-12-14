@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-11T15:14:06+00:00",
+  "updated": "2026-12-14T14:16:11+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "pubDate": "2026-12-14T00:00:00+00:00"
+    },
     {
       "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
@@ -48,11 +53,6 @@
     {
       "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-      "pubDate": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
       "pubDate": "2026-12-11T00:00:00+00:00"
     }
   ]
