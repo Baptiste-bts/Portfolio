@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-16T21:07:44+00:00",
+  "updated": "2026-12-17T22:09:39+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
+    {
+      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "pubDate": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "pubDate": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "pubDate": "2026-12-17T00:00:00+00:00"
+    },
     {
       "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
@@ -38,21 +53,6 @@
     {
       "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-      "pubDate": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-      "pubDate": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
-      "pubDate": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
       "pubDate": "2026-12-11T00:00:00+00:00"
     }
   ]
