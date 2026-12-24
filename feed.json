@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-23T23:02:08+00:00",
+  "updated": "2026-12-24T14:04:12+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
+    {
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "pubDate": "2026-12-24T00:00:00+00:00"
+    },
     {
       "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
@@ -49,11 +54,6 @@
       "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
       "pubDate": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-      "pubDate": "2026-12-17T00:00:00+00:00"
     }
   ]
 }
