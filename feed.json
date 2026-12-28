@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-24T22:59:13+00:00",
+  "updated": "2026-12-28T22:32:57+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
+    {
+      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "pubDate": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+      "pubDate": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+      "pubDate": "2026-12-28T00:00:00+00:00"
+    },
     {
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
@@ -39,21 +54,6 @@
       "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
       "pubDate": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
-      "pubDate": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-      "pubDate": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-      "pubDate": "2026-12-18T00:00:00+00:00"
     }
   ]
 }
