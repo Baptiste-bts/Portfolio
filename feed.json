@@ -1,15 +1,10 @@
 {
-  "updated": "2026-12-28T22:32:57+00:00",
+  "updated": "2026-12-29T20:01:32+00:00",
   "source": [
     "https://cert.cyber.gouv.fr/avis/feed/",
     "https://cert.cyber.gouv.fr/alerte/feed/"
   ],
   "items": [
-    {
-      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
-      "pubDate": "2026-12-28T00:00:00+00:00"
-    },
     {
       "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
@@ -21,12 +16,17 @@
       "pubDate": "2026-12-28T00:00:00+00:00"
     },
     {
+      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "pubDate": "2026-12-28T00:00:00+00:00"
+    },
+    {
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
       "pubDate": "2026-12-24T00:00:00+00:00"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "pubDate": "2026-12-24T00:00:00+00:00"
     },
